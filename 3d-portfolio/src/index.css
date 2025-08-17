@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-md bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 transition shadow-sm;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-md border border-white/20 hover:border-white/40 text-white px-4 py-2 transition;
+  }
+  .section {
+    @apply py-24 md:py-32;
+  }
+  .card {
+    @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm;
+  }
+}
