@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | 3D Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Three.js Background Canvas -->
+  <canvas id="bg"></canvas>
+
+  <!-- Site Header & Navigation -->
+  <header>
+    <h1>Your Name</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero / Intro Panel -->
+  <section id="intro" class="panel full">
+    <h2>Hi, I'm <span class="highlight">Your Name</span></h2>
+    <p>Front-End Developer &amp; 3D Enthusiast crafting immersive web experiences.</p>
+  </section>
+
+  <!-- About Panel -->
+  <section id="about" class="panel">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate developer who loves blending design &amp; technology to build
+      memorable digital moments. When I’m not coding, you’ll find me exploring
+      shader art, gaming, or sketching interface ideas.
+    </p>
+  </section>
+
+  <!-- Skills Panel -->
+  <section id="skills" class="panel">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>JavaScript</li>
+      <li>Three.js</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Python</li>
+      <li>UI/UX</li>
+    </ul>
+  </section>
+
+  <!-- Projects Panel -->
+  <section id="projects" class="panel">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <article class="card">
+        <h3>Project One</h3>
+        <p>A web-based data visualization tool powered by D3.js.</p>
+        <a href="#" target="_blank" rel="noopener">View Code</a>
+      </article>
+      <article class="card">
+        <h3>Project Two</h3>
+        <p>An AR experience bringing products to life in the browser.</p>
+        <a href="#" target="_blank" rel="noopener">Visit Site</a>
+      </article>
+      <article class="card">
+        <h3>Project Three</h3>
+        <p>Procedurally-generated 3D landscapes built with WebGL.</p>
+        <a href="#" target="_blank" rel="noopener">See Demo</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Panel -->
+  <section id="contact" class="panel">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <p>
+      LinkedIn:
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener"
+        >yourprofile</a
+      >
+    </p>
+    <p>
+      GitHub:
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener"
+        >yourusername</a
+      >
+    </p>
+  </section>
+
+  <!-- Vendor Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>
