@@ -1,0 +1,48 @@
+{
+  "name": "3d-animated-portfolio",
+  "version": "1.0.0",
+  "description": "A stunning 3D animated web portfolio built with Three.js and modern web technologies",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "build": "echo 'Portfolio is ready to deploy!'",
+    "deploy:netlify": "echo 'Drag and drop the dist folder to Netlify'",
+    "deploy:vercel": "vercel --prod",
+    "deploy:github": "echo 'Push to GitHub and enable GitHub Pages'"
+  },
+  "keywords": [
+    "portfolio",
+    "3d",
+    "threejs",
+    "webgl",
+    "animation",
+    "responsive",
+    "modern",
+    "developer",
+    "frontend",
+    "interactive"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/3d-animated-portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/3d-animated-portfolio/issues"
+  },
+  "homepage": "https://yourusername.github.io/3d-animated-portfolio",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
